@@ -1,0 +1,8 @@
+{
+  "filename": "illuminaHumanv2BeadID.db_1.8.0.tar.gz",
+  "maintainer": "Mark Dunning <mark.dunning@cancer.org.uk>",
+  "package": "illuminaHumanv2BeadID.db",
+  "source_ver": "src/contrib/illuminaHumanv2BeadID.db_1.8.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/illuminaHumanv2BeadID.db_1.8.0.tar.gz",
+  "version": "1.8.0"
+}
